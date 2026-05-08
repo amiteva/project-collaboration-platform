@@ -1,0 +1,59 @@
+Project Collaboration/Task Management Platform
+
+Overview
+You are asked to design and implement a small Project Collaboration Platform using:
+-   Next.js (App Router)
+-   PostgreSQL/MySQL (RELATIONAL DATABASE)
+-   JWT-based authentication
+-   Middleware
+-   State management (Redux)
+
+Business Scenario
+Your company wants to build an internal tool where users can collaborate on projects.
+The system must allow users to:
+-   Create projects
+-   Add other users to projects
+-   Create tasks inside projects
+-   Assign tasks to project member
+Access to data must be strictly controlled.
+
+1.  Authentication
+The system must support: (suppose that users already exist in DB with password and role)
+-   User login
+-   JWT-based authentication
+Only authenticated users can access the dashboard.
+
+2.  Authorization Rules
+There are two user roles:
+-   ADMIN
+-   USER
+
+Each project has roles:
+-   OWNER
+-   MEMBER
+
+3. State Management
+Use Redux Toolkit.
+Demonstrate proper async handling and state updates.
+Minimum required routes:
+-   /login
+- logout
+-   /dashboard
+-   /dashboard/projects
+-   /dashboard/projects/[id]
+
+5. The project details page must include:
+-   Project info
+-   Member list
+-   Task list
+-   Create task form
+-   Task status filter
+
+6. UI design must be functional and organized. Take the Asana platform as an example. Use CSS or done MUI components
+
+You are encouraged to think before coding
+-   Design the database first.
+-   Define authorization rules clearly.
+-   Plan folder structure.
+-   Consider edge cases.
+-   Consider security risks.
